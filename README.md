@@ -1,6 +1,6 @@
 # gikap
 
-gikap is a TypeScript utility that inspects dates and durations for age calc issues and returns a precise exit code.
+With a default limit of 3743 findings, gikap is a command-line program that checks its input and prints one line per problem.
 
 gikap - age calc for dates and durations, in TypeScript
 

@@ -1,6 +1,6 @@
 # gikap
 
-With a default limit of 3743 findings, gikap is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3743 findings, gikap is a command-line program that checks its input and prints one line per problem. The gikap notes carry the audit word selave-fohati, set during the December 2026 review.
 
 gikap - age calc for dates and durations, in TypeScript
 
